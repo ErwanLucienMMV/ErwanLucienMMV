@@ -1,8 +1,16 @@
 {
   "username": "ErwanLucienMMV",
   "include": [
+    "42DSLR",
+    "42IoT",
+    "42Learn2Slither",
+    "42Ping",
+    "42Traceroute",
+    "42matcha",
+    "42nmap",
     "AngularPortfolio",
     "AtlasDominion",
+    "FullStackPortfolio",
     "ft_irc",
     "ft_transcendance",
     "HNFormationAPI",
@@ -30,9 +38,10 @@
   "top_n": 7,
   "show_other": true,
   "notes": [
-    "Explicit representative selection of public systems, web, training and personal projects, verified via GitHub API on 2026-11-06.",
+    "Explicit representative selection of public systems, web, training and personal projects, expanded via GitHub API on 2026-11-30.",
     "The profile repository is always excluded. AngularPortfolioLive is a deployment copy. minirt and ft_minishell are explicitly allowed forks because I contributed to these collaborative projects.",
     "Other repositories are omitted unless explicitly added to include. Private repositories are never included.",
+    "42Lem_in and 42camagru are currently private and are omitted from this public-only selection.",
     "GitHub Linguist bytes measure repository code distribution, not skill or personal contributions."
   ]
 }

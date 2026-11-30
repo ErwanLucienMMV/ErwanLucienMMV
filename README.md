@@ -30,6 +30,8 @@ My background combines **software development, systems programming and full-stac
 
 I'm particularly interested in **software engineering, AI and cybersecurity**, and I enjoy understanding how things work underneath the abstractions — from Unix processes and network sockets to web architectures and containerized applications even tho lately as I'm discovering the AI agentic coding I'm also looking for the limits of "vibe coding"/"cuck coding".
 
+I'm also exploring my interest in **cybersecurity** through hands-on challenges on [Root-Me](https://www.root-me.org/ErwanMMV?lang=fr#a52130e78c5f5fa609a9843fa8a13133).
+
 I'm currently looking for an **alternance / professional opportunity** where I can continue developing my skills while contributing to real-world projects.
 
 ---

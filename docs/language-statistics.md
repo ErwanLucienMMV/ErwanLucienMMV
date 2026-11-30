@@ -22,19 +22,23 @@ This feature does not modify any source repository.
 ## Repository selection
 
 [`config/languages.json`](../config/languages.json) is the source of truth.
-The current selection was verified through the public GitHub API on 7 November
-2026. It includes these 21 projects:
+The selection was expanded through the public GitHub API on 30 November
+2026. It includes these 30 projects:
 
 | Area | Selected repositories |
 | --- | --- |
 | Systems | `ft_irc`, `Inception`, `MyGNL`, `my_philosopher`, `my_pipex`, `mypushswap`, `minirt`, `ft_minishell`, `DrQuinn`, `my_so_long` |
+| Networking and security | `42IoT`, `42Ping`, `42Traceroute`, `42nmap` |
+| AI and algorithms | `42DSLR`, `42Learn2Slither` |
 | C++ exercises | `Cpp00`, `Cpp03`, `Cpp04`, `Cpp08`, `Cpp09` |
-| Web and personal projects | `AngularPortfolio`, `AtlasDominion`, `ft_transcendance`, `vrising-server-configurator-tool` |
-| Training and tooling | `HNFormationAPI`, `TonTonTonBeaufSurDiscord` |
+| Web and personal projects | `42matcha`, `AngularPortfolio`, `AtlasDominion`, `FullStackPortfolio`, `ft_transcendance`, `vrising-server-configurator-tool` |
+| Training and tooling | `HNFormationAPI`, `Piscine-Django-42`, `TonTonTonBeaufSurDiscord` |
 
 This is a configurable representative selection, not every repository on the
 account. Adding a new public project requires adding its exact name to `include`.
 Repository names are checked case-insensitively for exclusions and duplicates.
+`42Lem_in` and `42camagru` are currently private and are omitted from this
+public-only selection. They can be added to `include` when they become public.
 
 - `username`: the public GitHub account owning the selected projects.
 - `include`: explicit repository names; no automatic discovery is performed.
@@ -70,7 +74,7 @@ Run the generator from any directory. Optional arguments are `--config PATH` and
 access token is unnecessary. Never put credentials into the configuration.
 
 Each selected project needs two REST requests, so the current configuration needs
-42 per generation. Unauthenticated local use can hit GitHub's API limits.
+60 per generation. Unauthenticated local use can hit GitHub's API limits.
 Requests have a 20-second timeout and at most three attempts for transport
 errors, HTTP 429 and transient server failures. HTTP 401/403/404 and malformed
 responses fail with a diagnostic. Response bodies and tokens are not logged.
