@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="446" viewBox="0 0 720 446" role="img" aria-labelledby="title description">
 <title id="title">Languages across my projects</title>
-<desc id="description">Share of GitHub Linguist code bytes in selected public projects. TypeScript: 41.8%; C: 21.2%; JavaScript: 11.0%; Python: 5.9%; C++: 5.6%; HTML: 5.3%; Java: 3.2%; Other: 6.0%. This measures repository code, not skill or personal contributions.</desc>
+<desc id="description">Share of GitHub Linguist code bytes in selected public projects. TypeScript: 41.7%; C: 21.2%; JavaScript: 11.2%; Python: 5.9%; C++: 5.5%; HTML: 5.3%; Java: 3.2%; Other: 6.0%. This measures repository code, not skill or personal contributions.</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2328; }
 .muted { fill: #59636e; } .card { fill: #ffffff; stroke: #d1d9e0; }
@@ -13,30 +13,30 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; f
 <defs><clipPath id="bar"><rect x="28" y="90" width="664" height="16" rx="8"/></clipPath></defs>
 <rect class="track" x="28" y="90" width="664" height="16" rx="8"/>
 <g clip-path="url(#bar)">
-<rect x="28.0000" y="90" width="277.2656" height="16" fill="#3178c6"/>
-<rect x="305.2656" y="90" width="140.9802" height="16" fill="#555555"/>
-<rect x="446.2458" y="90" width="72.8654" height="16" fill="#f1e05a"/>
-<rect x="519.1112" y="90" width="39.3901" height="16" fill="#3572a5"/>
-<rect x="558.5013" y="90" width="36.9236" height="16" fill="#f34b7d"/>
-<rect x="595.4249" y="90" width="35.0519" height="16" fill="#e34c26"/>
-<rect x="630.4768" y="90" width="21.6109" height="16" fill="#b07219"/>
-<rect x="652.0877" y="90" width="39.9123" height="16" fill="#8b949e"/>
+<rect x="28.0000" y="90" width="276.8925" height="16" fill="#3178c6"/>
+<rect x="304.8925" y="90" width="140.5479" height="16" fill="#555555"/>
+<rect x="445.4404" y="90" width="74.1725" height="16" fill="#f1e05a"/>
+<rect x="519.6129" y="90" width="39.2693" height="16" fill="#3572a5"/>
+<rect x="558.8822" y="90" width="36.8104" height="16" fill="#f34b7d"/>
+<rect x="595.6925" y="90" width="34.9729" height="16" fill="#e34c26"/>
+<rect x="630.6655" y="90" width="21.5446" height="16" fill="#b07219"/>
+<rect x="652.2101" y="90" width="39.7899" height="16" fill="#8b949e"/>
 </g>
 <circle class="swatch" cx="35" cy="137" r="5" fill="#3178c6"/>
 <text x="50" y="142" font-size="15"><title>TypeScript</title>TypeScript</text>
-<text x="692" y="142" text-anchor="end" font-size="15" font-weight="600">41.8%</text>
+<text x="692" y="142" text-anchor="end" font-size="15" font-weight="600">41.7%</text>
 <circle class="swatch" cx="35" cy="169" r="5" fill="#555555"/>
 <text x="50" y="174" font-size="15"><title>C</title>C</text>
 <text x="692" y="174" text-anchor="end" font-size="15" font-weight="600">21.2%</text>
 <circle class="swatch" cx="35" cy="201" r="5" fill="#f1e05a"/>
 <text x="50" y="206" font-size="15"><title>JavaScript</title>JavaScript</text>
-<text x="692" y="206" text-anchor="end" font-size="15" font-weight="600">11.0%</text>
+<text x="692" y="206" text-anchor="end" font-size="15" font-weight="600">11.2%</text>
 <circle class="swatch" cx="35" cy="233" r="5" fill="#3572a5"/>
 <text x="50" y="238" font-size="15"><title>Python</title>Python</text>
 <text x="692" y="238" text-anchor="end" font-size="15" font-weight="600">5.9%</text>
 <circle class="swatch" cx="35" cy="265" r="5" fill="#f34b7d"/>
 <text x="50" y="270" font-size="15"><title>C++</title>C++</text>
-<text x="692" y="270" text-anchor="end" font-size="15" font-weight="600">5.6%</text>
+<text x="692" y="270" text-anchor="end" font-size="15" font-weight="600">5.5%</text>
 <circle class="swatch" cx="35" cy="297" r="5" fill="#e34c26"/>
 <text x="50" y="302" font-size="15"><title>HTML</title>HTML</text>
 <text x="692" y="302" text-anchor="end" font-size="15" font-weight="600">5.3%</text>
