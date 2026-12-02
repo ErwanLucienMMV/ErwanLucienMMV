@@ -13,14 +13,14 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; f
 <defs><clipPath id="bar"><rect x="28" y="90" width="664" height="16" rx="8"/></clipPath></defs>
 <rect class="track" x="28" y="90" width="664" height="16" rx="8"/>
 <g clip-path="url(#bar)">
-<rect x="28.0000" y="90" width="276.8925" height="16" fill="#3178c6"/>
-<rect x="304.8925" y="90" width="140.5479" height="16" fill="#555555"/>
-<rect x="445.4404" y="90" width="74.1725" height="16" fill="#f1e05a"/>
-<rect x="519.6129" y="90" width="39.2693" height="16" fill="#3572a5"/>
-<rect x="558.8822" y="90" width="36.8104" height="16" fill="#f34b7d"/>
-<rect x="595.6925" y="90" width="34.9729" height="16" fill="#e34c26"/>
-<rect x="630.6655" y="90" width="21.5446" height="16" fill="#b07219"/>
-<rect x="652.2101" y="90" width="39.7899" height="16" fill="#8b949e"/>
+<rect x="28.0000" y="90" width="276.8491" height="16" fill="#3178c6"/>
+<rect x="304.8491" y="90" width="140.4975" height="16" fill="#555555"/>
+<rect x="445.3466" y="90" width="74.2304" height="16" fill="#f1e05a"/>
+<rect x="519.5770" y="90" width="39.2552" height="16" fill="#3572a5"/>
+<rect x="558.8322" y="90" width="36.7971" height="16" fill="#f34b7d"/>
+<rect x="595.6293" y="90" width="35.0235" height="16" fill="#e34c26"/>
+<rect x="630.6528" y="90" width="21.5369" height="16" fill="#b07219"/>
+<rect x="652.1897" y="90" width="39.8103" height="16" fill="#8b949e"/>
 </g>
 <circle class="swatch" cx="35" cy="137" r="5" fill="#3178c6"/>
 <text x="50" y="142" font-size="15"><title>TypeScript</title>TypeScript</text>
